@@ -18,7 +18,7 @@ export default defineConfig({
     search: { provider: 'local' },
     footer: { message: 'MIT Licensed.', copyright: '© 2026 AstralWave' },
     editLink: {
-      pattern: 'https://github.com/astralwaveorg/solovault/edit/main/docs/:path',
+      pattern: 'https://github.com/barogram/solovault/edit/main/docs/:path',
       text: '📝 在 GitHub 上改进此页'
     },    
     lastUpdated: { text: '最后更新于' },
